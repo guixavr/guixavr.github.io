@@ -14,7 +14,7 @@ Os endereços estão cadastrados na Google Play e no AdMob.
 | `/app-ads.txt` | `public/app-ads.txt` (verificação do AdMob) |
 | `/notenow/privacy/` | `public/notenow/privacy/index.html` |
 | `/gemla/privacy/` | `public/gemla/privacy/index.html` (pt-BR, `#en` e `#es`) |
-| `/gemla/delete-account/` | `public/gemla/delete-account/index.html` |
+| `/gemla/delete-account/` | `public/gemla/delete-account/index.html` (pt-BR, `#en` e `#es`) |
 
 Para um app novo: crie `public/<app>/privacy/index.html` (e `delete-account/` se o app tiver conta) e adicione os links em `public/index.html`.
 

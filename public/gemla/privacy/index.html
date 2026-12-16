@@ -22,56 +22,67 @@ th,td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertica
 <body>
 <nav><a href="#pt-BR">Português</a> · <a href="#en">English</a> · <a href="#es">Español</a></nav>
 <h1>Política de Privacidade — Gemla</h1>
-<p>Última atualização: 11 de novembro de 2026</p>
+<p>Última atualização / Last updated / Última actualización: 16/12/2026</p>
 <p>Endereço público desta política / Public URL of this policy / Dirección pública de esta política: <a href="https://guixavr.github.io/gemla/privacy/">https://guixavr.github.io/gemla/privacy/</a></p>
 
 <h2 id="pt-BR" lang="pt-BR">Português (Brasil)</h2>
-<p>O Gemla é um jogo de quebra-cabeça de blocos para celular, desenvolvido por Guilherme Xavier (desenvolvedor individual, responsável pelos dados tratados pelo app). Esta política explica quais dados o jogo usa, por que e como você pode controlá-los.</p>
+<div lang="pt-BR">
+<p>O Gemla é um jogo de quebra-cabeça de blocos para Android e iPhone/iPad, desenvolvido por Guilherme Xavier (desenvolvedor individual, responsável pelos dados tratados pelo app). Esta política explica quais dados o jogo usa, para quê e como você pode controlá-los.</p>
 
 <h3>Resumo</h3>
 <ul>
 <li>Você pode jogar <strong>sem criar cadastro</strong>. O jogo cria uma conta anônima automaticamente para salvar seu progresso.</li>
-<li>Se quiser, você pode <strong>entrar com o Google</strong> para não perder o progresso ao trocar de celular.</li>
+<li>Se quiser, você pode <strong>entrar com o Google ou com a Apple</strong> para não perder o progresso ao trocar de aparelho.</li>
+<li>Conquistas e o placar do modo infinito usam o <strong>Google Play Games</strong> (Android) ou o <strong>Game Center</strong> (iPhone/iPad).</li>
 <li>O jogo exibe <strong>anúncios do Google AdMob</strong> e usa serviços do <strong>Google Firebase</strong>.</li>
-<li>No <strong>ranking do desafio diário</strong>, seu apelido e sua pontuação ficam visíveis para outros jogadores.</li>
+<li>Nos <strong>rankings</strong> (desafio diário e semanal), seu apelido e sua pontuação ficam visíveis para outros jogadores, que podem denunciar apelidos impróprios.</li>
+<li>Compras são feitas pela <strong>Google Play</strong> ou pela <strong>App Store</strong>; o jogo nunca vê seus dados de pagamento.</li>
 <li>Você pode <strong>excluir sua conta e seus dados</strong> a qualquer momento, dentro do próprio jogo.</li>
 </ul>
 
 <h3>Dados que o jogo usa</h3>
 <table>
 <tr><th>Dado</th><th>Para quê</th><th>Onde fica</th></tr>
-<tr><td>Progresso do jogo: estrelas por fase, recordes, moedas, estilos de bloco, resultados do desafio diário, configurações de som, apelido</td><td>Salvar seu jogo e sincronizar entre aparelhos</td><td>No seu aparelho e no Firebase Cloud Firestore (Google)</td></tr>
+<tr><td>Progresso do jogo: estrelas por fase, recordes, moedas, poderes, estilos, missões, presentes, sequência do desafio diário, configurações e apelido</td><td>Salvar seu jogo e sincronizar entre aparelhos</td><td>No seu aparelho e no Firebase Cloud Firestore (Google)</td></tr>
 <tr><td>Identificador da conta (anônimo, gerado pelo Firebase Authentication)</td><td>Associar o progresso a você sem pedir cadastro</td><td>Firebase Authentication</td></tr>
-<tr><td>Nome, e-mail e identificador da conta Google (somente se você escolher "Entrar com Google")</td><td>Recuperar seu progresso em outro aparelho</td><td>Firebase Authentication</td></tr>
-<tr><td>Apelido e pontuação no desafio diário</td><td>Exibir o ranking do dia, visível para os outros jogadores</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Nome, e-mail e identificador da conta Google (só se você tocar em "Entrar com Google")</td><td>Recuperar seu progresso em outro aparelho</td><td>Firebase Authentication</td></tr>
+<tr><td>Nome (se você permitir), e-mail (pode ser o e-mail oculto criado pela Apple) e identificador da conta Apple (só se você tocar em "Entrar com a Apple")</td><td>Recuperar seu progresso em outro aparelho</td><td>Firebase Authentication</td></tr>
+<tr><td>Apelido e pontuação no desafio diário e no ranking semanal do modo infinito</td><td>Mostrar os rankings, visíveis para os outros jogadores</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Denúncia de apelido: identificador de quem denunciou, identificador e apelido do jogador denunciado, ranking e data</td><td>Moderar apelidos impróprios</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Identificador de jogador, recorde do modo infinito e conquistas</td><td>Conquistas e placar do Play Games / Game Center</td><td>Google Play Games ou Apple Game Center, na sua conta de jogos</td></tr>
+<tr><td>Itens comprados (confirmação enviada pela loja)</td><td>Liberar e restaurar o que você comprou</td><td>No seu aparelho e no seu progresso salvo</td></tr>
 <tr><td>Eventos de uso do jogo (ex.: fase iniciada/concluída, pontuação, poderes usados), identificador de instalação, modelo do aparelho, versão do sistema, país/região aproximados</td><td>Entender como o jogo é jogado e ajustar a dificuldade das fases</td><td>Google Analytics para Firebase</td></tr>
 <tr><td>Relatórios de falha (registro técnico do erro, estado do aparelho, identificador de instalação)</td><td>Encontrar e corrigir erros</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Identificador de publicidade, endereço IP (que permite estimar a localização aproximada), informações do aparelho e interações com anúncios</td><td>Exibir anúncios e medir seu desempenho</td><td>Google AdMob</td></tr>
+<tr><td>Identificador de instalação e sinal de integridade do app (Play Integrity no Android, App Attest/DeviceCheck no iPhone)</td><td>Baixar ajustes do jogo e confirmar que os pedidos vêm do app original, para proteger os rankings</td><td>Firebase Remote Config e Firebase App Check</td></tr>
+<tr><td>Identificador de publicidade (no iPhone, só se você permitir o rastreamento), endereço IP (que permite estimar a localização aproximada), informações do aparelho e interações com anúncios</td><td>Exibir anúncios e medir seu desempenho</td><td>Google AdMob</td></tr>
 </table>
-<p>O Gemla <strong>não</strong> acessa seus contatos, fotos, arquivos, microfone, câmera nem sua localização precisa.</p>
+<p>O Gemla <strong>não</strong> acessa seus contatos, fotos, arquivos, microfone, câmera nem sua localização precisa. Os lembretes do jogo são agendados no próprio aparelho e não enviam dados.</p>
 
 <h3>Anúncios e consentimento</h3>
-<p>O jogo exibe anúncios do Google AdMob: banners, anúncios entre partidas e anúncios premiados opcionais (por exemplo, para continuar uma partida). Para usuários do Espaço Econômico Europeu, do Reino Unido, da Suíça e de estados dos EUA com leis de privacidade específicas, o jogo mostra um formulário de consentimento antes de exibir anúncios, e você pode mudar sua escolha depois pelo botão de privacidade (ícone de escudo) na tela inicial. Saiba como o Google usa informações de apps que usam seus serviços: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<p>O jogo exibe anúncios do Google AdMob: banners, anúncios entre partidas e anúncios premiados opcionais (por exemplo, para ganhar jogadas extras).</p>
+<p>Para usuários do Espaço Econômico Europeu, do Reino Unido, da Suíça e de estados dos EUA com leis de privacidade específicas, o jogo mostra um formulário de consentimento antes de exibir anúncios. Você pode mudar sua escolha depois em <strong>Configurações → Privacidade dos anúncios</strong>.</p>
+<p>No iPhone e no iPad, o jogo pede permissão para rastreamento (App Tracking Transparency). Se você não permitir, o identificador de publicidade não é usado e os anúncios continuam aparecendo, sem personalização por rastreamento.</p>
+<p>Saiba como o Google usa informações de apps que usam seus serviços: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 
 <h3>Compras</h3>
-<p>A opção "Remover anúncios" é uma compra única processada pela Google Play (ou pela App Store, no iPhone). O Gemla nunca vê nem armazena dados de cartão ou de pagamento; a loja informa ao jogo apenas se a compra foi concluída.</p>
+<p>O jogo oferece compras opcionais: "Remover anúncios", o Pacote de Boas-Vindas e pacotes de moedas. Elas são processadas pela Google Play ou pela App Store. O Gemla nunca vê nem armazena dados de cartão ou de pagamento; a loja informa ao jogo apenas qual item foi comprado.</p>
 
 <h3>Compartilhamento</h3>
 <p>Quando você toca em "Compartilhar" no resultado do desafio diário, o texto do resultado é enviado para o app que você escolher. Esse app passa a ter o conteúdo e segue a própria política.</p>
-<p>Não vendemos seus dados. Os dados são tratados pelos serviços do Google citados acima, que atuam como operadores e podem armazená-los em servidores fora do Brasil, conforme as políticas do Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> e <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<p>Não vendemos seus dados. Os dados são tratados pelos serviços do Google e da Apple citados acima, que atuam como operadores e podem armazená-los em servidores fora do Brasil, conforme as políticas deles: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> e <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</p>
 
 <h3>Por quanto tempo</h3>
-<p>O progresso e o ranking ficam guardados enquanto sua conta existir. Dados de Analytics são mantidos por até 14 meses. Relatórios de falha são mantidos por até 90 dias. Ao excluir sua conta, os dados de progresso e de ranking são apagados imediatamente.</p>
+<p>O progresso e as pontuações nos rankings ficam guardados enquanto sua conta existir e são apagados imediatamente quando você a exclui. Denúncias de apelido ficam guardadas só pelo tempo necessário para a moderação. Dados do Analytics são mantidos por até 14 meses e relatórios de falha por até 90 dias. Conquistas e recordes do Play Games e do Game Center ficam na sua conta do Google ou da Apple e seguem as regras desses serviços.</p>
 
 <h3 id="excluir">Como excluir sua conta e seus dados</h3>
 <ul>
-<li><strong>No jogo:</strong> toque no botão de conta (ícone de pessoa, no canto superior direito da tela inicial) → <strong>Excluir minha conta e dados</strong>. Isso apaga seu progresso salvo na nuvem, suas pontuações no ranking e sua conta; o jogo recomeça do zero.</li>
-<li><strong>Sem acesso ao jogo:</strong> envie um e-mail para <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20excluir%20meus%20dados">guilhermexavierdev@gmail.com</a> com o assunto "Gemla - excluir meus dados", informando o e-mail da conta Google usada no jogo (se você entrou com o Google). Atendemos em até 30 dias.</li>
+<li><strong>No jogo:</strong> toque em <strong>Configurações</strong> (engrenagem, no canto superior direito da tela inicial) → <strong>Conta</strong> → <strong>Excluir minha conta e dados</strong>. Isso apaga seu progresso salvo na nuvem, suas pontuações nos rankings e sua conta (se você entrou com a Apple, o acesso do Gemla à sua conta Apple também é revogado); o jogo recomeça do zero.</li>
+<li><strong>Sem acesso ao jogo:</strong> envie um e-mail para <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20excluir%20meus%20dados">guilhermexavierdev@gmail.com</a> com o assunto "Gemla - excluir meus dados", informando o e-mail da conta Google ou Apple usada no jogo (se você entrou com uma delas). Atendemos em até 30 dias.</li>
 </ul>
 <p>Mais detalhes: <a href="https://guixavr.github.io/gemla/delete-account/">https://guixavr.github.io/gemla/delete-account/</a>.</p>
 
 <h3>Seus direitos (LGPD)</h3>
-<p>Você pode, a qualquer momento, confirmar se tratamos seus dados, acessá-los, corrigi-los (por exemplo, mudar o apelido no ranking), pedir a exclusão e revogar consentimentos. Os dados usados pelo AdMob e pelo Analytics são tratados pelo Google: você pode gerenciá-los em <a href="https://myadcenter.google.com">https://myadcenter.google.com</a> e redefinir ou excluir o ID de publicidade em Configurações do Android &gt; Privacidade &gt; Anúncios (o caminho pode variar conforme o aparelho). Para dúvidas ou pedidos, use o contato abaixo.</p>
+<p>Você pode, a qualquer momento, confirmar se tratamos seus dados, acessá-los, corrigi-los (por exemplo, mudar o apelido no ranking), pedir a exclusão e revogar consentimentos. Os dados usados pelo AdMob e pelo Analytics são tratados pelo Google: você pode gerenciá-los em <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>. Para redefinir o identificador de publicidade: no Android, em Configurações &gt; Privacidade &gt; Anúncios; no iPhone, em Ajustes &gt; Privacidade e Segurança &gt; Rastreamento (os caminhos podem variar conforme o aparelho). Para dúvidas ou pedidos, use o contato abaixo.</p>
 
 <h3>Crianças</h3>
 <p>O Gemla é destinado a maiores de 13 anos e não coleta intencionalmente dados de crianças menores de 13. Se você acredita que uma criança nos forneceu dados, entre em contato para que possamos apagá-los.</p>
@@ -81,54 +92,66 @@ th,td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertica
 
 <h3>Contato</h3>
 <p>Guilherme Xavier — <a href="mailto:guilhermexavierdev@gmail.com">guilhermexavierdev@gmail.com</a></p>
+</div>
 
 <h2 id="en" lang="en">English (US)</h2>
-<p>Gemla is a block puzzle game for mobile devices, developed by Guilherme Xavier (individual developer, responsible for the data processed by the app). This policy explains what data the game uses, why, and how you can control it.</p>
+<div lang="en">
+<p>Gemla is a block puzzle game for Android and iPhone/iPad, developed by Guilherme Xavier (individual developer, responsible for the data processed by the app). This policy explains what data the game uses, why, and how you can control it.</p>
 
 <h3>Summary</h3>
 <ul>
 <li>You can play <strong>without signing up</strong>. The game automatically creates an anonymous account to save your progress.</li>
-<li>Optionally, you can <strong>sign in with Google</strong> so you don't lose progress when switching phones.</li>
+<li>Optionally, you can <strong>sign in with Google or Apple</strong> so you don't lose progress when switching devices.</li>
+<li>Achievements and the endless mode leaderboard use <strong>Google Play Games</strong> (Android) or <strong>Game Center</strong> (iPhone/iPad).</li>
 <li>The game shows <strong>Google AdMob ads</strong> and uses <strong>Google Firebase</strong> services.</li>
-<li>In the <strong>daily challenge leaderboard</strong>, your nickname and score are visible to other players.</li>
+<li>On the <strong>leaderboards</strong> (daily challenge and weekly), your nickname and score are visible to other players, who can report inappropriate nicknames.</li>
+<li>Purchases are made through <strong>Google Play</strong> or the <strong>App Store</strong>; the game never sees your payment details.</li>
 <li>You can <strong>delete your account and data</strong> at any time, from within the game.</li>
 </ul>
 
 <h3>Data the game uses</h3>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it is stored</th></tr>
-<tr><td>Game progress: stars per level, high scores, coins, block styles, daily challenge results, sound settings, nickname</td><td>Save your game and sync across devices</td><td>On your device and in Firebase Cloud Firestore (Google)</td></tr>
+<tr><td>Game progress: stars per level, high scores, coins, powers, styles, missions, gifts, daily challenge streak, settings and nickname</td><td>Save your game and sync across devices</td><td>On your device and in Firebase Cloud Firestore (Google)</td></tr>
 <tr><td>Account identifier (anonymous, generated by Firebase Authentication)</td><td>Link progress to you without sign-up</td><td>Firebase Authentication</td></tr>
-<tr><td>Google account name, email and identifier (only if you choose "Sign in with Google")</td><td>Restore your progress on another device</td><td>Firebase Authentication</td></tr>
-<tr><td>Nickname and daily challenge score</td><td>Show the daily leaderboard, visible to other players</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Google account name, email and identifier (only if you tap "Sign in with Google")</td><td>Restore your progress on another device</td><td>Firebase Authentication</td></tr>
+<tr><td>Name (if you allow it), email (may be the private relay email created by Apple) and Apple account identifier (only if you tap "Sign in with Apple")</td><td>Restore your progress on another device</td><td>Firebase Authentication</td></tr>
+<tr><td>Nickname and score on the daily challenge and on the weekly endless mode leaderboard</td><td>Show the leaderboards, visible to other players</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Nickname report: identifier of the reporter, identifier and nickname of the reported player, leaderboard and date</td><td>Moderate inappropriate nicknames</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Player identifier, endless mode high score and achievements</td><td>Play Games / Game Center achievements and leaderboard</td><td>Google Play Games or Apple Game Center, in your gaming account</td></tr>
+<tr><td>Purchased items (confirmation sent by the store)</td><td>Unlock and restore what you bought</td><td>On your device and in your saved progress</td></tr>
 <tr><td>Gameplay events (e.g. level started/finished, score, powers used), installation identifier, device model, OS version, approximate country/region</td><td>Understand how the game is played and tune level difficulty</td><td>Google Analytics for Firebase</td></tr>
 <tr><td>Crash reports (technical error log, device state, installation identifier)</td><td>Find and fix bugs</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Advertising ID, IP address (which allows estimating approximate location), device information and ad interactions</td><td>Show ads and measure their performance</td><td>Google AdMob</td></tr>
+<tr><td>Installation identifier and app integrity signal (Play Integrity on Android, App Attest/DeviceCheck on iPhone)</td><td>Download game settings and confirm requests come from the genuine app, to protect the leaderboards</td><td>Firebase Remote Config and Firebase App Check</td></tr>
+<tr><td>Advertising ID (on iPhone, only if you allow tracking), IP address (which allows estimating approximate location), device information and ad interactions</td><td>Show ads and measure their performance</td><td>Google AdMob</td></tr>
 </table>
-<p>Gemla does <strong>not</strong> access your contacts, photos, files, microphone, camera or precise location.</p>
+<p>Gemla does <strong>not</strong> access your contacts, photos, files, microphone, camera or precise location. Game reminders are scheduled on the device itself and send no data.</p>
 
 <h3>Ads and consent</h3>
-<p>The game shows Google AdMob ads: banners, ads between games and optional rewarded ads (for example, to continue a game). For users in the European Economic Area, the UK, Switzerland and US states with specific privacy laws, the game shows a consent form before showing ads, and you can change your choice later with the privacy button (shield icon) on the home screen. Learn how Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<p>The game shows Google AdMob ads: banners, ads between games and optional rewarded ads (for example, to get extra moves).</p>
+<p>For users in the European Economic Area, the UK, Switzerland and US states with specific privacy laws, the game shows a consent form before showing ads. You can change your choice later in <strong>Settings → Ad privacy</strong>.</p>
+<p>On iPhone and iPad, the game asks for tracking permission (App Tracking Transparency). If you don't allow it, the advertising ID is not used and ads keep showing without tracking-based personalization.</p>
+<p>Learn how Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 
 <h3>Purchases</h3>
-<p>"Remove ads" is a one-time purchase processed by Google Play (or the App Store on iPhone). Gemla never sees or stores card or payment details; the store only tells the game whether the purchase was completed.</p>
+<p>The game offers optional purchases: "Remove ads", the Starter Pack and coin packs. They are processed by Google Play or the App Store. Gemla never sees or stores card or payment details; the store only tells the game which item was bought.</p>
 
 <h3>Sharing</h3>
 <p>When you tap "Share" on the daily challenge result, the result text is sent to the app you choose. That app then has the content and follows its own policy.</p>
-<p>We do not sell your data. Data is processed by the Google services listed above, acting as processors, which may store it on servers outside your country, according to Google's policies: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<p>We do not sell your data. Data is processed by the Google and Apple services listed above, acting as processors, which may store it on servers outside your country, according to their policies: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> and <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</p>
 
 <h3>Retention</h3>
-<p>Progress and leaderboard data are kept while your account exists. Analytics data is kept for up to 14 months. Crash reports are kept for up to 90 days. When you delete your account, progress and leaderboard data are deleted immediately.</p>
+<p>Progress and leaderboard scores are kept while your account exists and are deleted immediately when you delete it. Nickname reports are kept only as long as needed for moderation. Analytics data is kept for up to 14 months and crash reports for up to 90 days. Play Games and Game Center achievements and scores stay in your Google or Apple account and follow those services' rules.</p>
 
 <h3 id="delete">How to delete your account and data</h3>
 <ul>
-<li><strong>In the game:</strong> tap the account button (person icon, top-right of the home screen) → <strong>Delete my account and data</strong>. This deletes your cloud progress, your leaderboard scores and your account; the game starts over from scratch.</li>
-<li><strong>Without access to the game:</strong> email <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20delete%20my%20data">guilhermexavierdev@gmail.com</a> with the subject "Gemla - delete my data", including the Google account email used in the game (if you signed in with Google). We respond within 30 days.</li>
+<li><strong>In the game:</strong> tap <strong>Settings</strong> (gear, top-right of the home screen) → <strong>Account</strong> → <strong>Delete my account and data</strong>. This deletes your cloud progress, your leaderboard scores and your account (if you signed in with Apple, Gemla's access to your Apple account is also revoked); the game starts over from scratch.</li>
+<li><strong>Without access to the game:</strong> email <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20delete%20my%20data">guilhermexavierdev@gmail.com</a> with the subject "Gemla - delete my data", including the Google or Apple account email used in the game (if you signed in with one). We respond within 30 days.</li>
 </ul>
 <p>More details: <a href="https://guixavr.github.io/gemla/delete-account/">https://guixavr.github.io/gemla/delete-account/</a>.</p>
 
 <h3>Your rights</h3>
-<p>You may, at any time, confirm whether we process your data, access it, correct it (for example, change your leaderboard nickname), request deletion and withdraw consent. Data used by AdMob and Analytics is handled by Google: you can manage it at <a href="https://myadcenter.google.com">https://myadcenter.google.com</a> and reset or delete the advertising ID in Android Settings &gt; Privacy &gt; Ads (the path may vary by device). For questions or requests, use the contact below.</p>
+<p>You may, at any time, confirm whether we process your data, access it, correct it (for example, change your leaderboard nickname), request deletion and withdraw consent. Data used by AdMob and Analytics is handled by Google: you can manage it at <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>. To reset the advertising ID: on Android, in Settings &gt; Privacy &gt; Ads; on iPhone, in Settings &gt; Privacy &amp; Security &gt; Tracking (paths may vary by device). For questions or requests, use the contact below.</p>
 
 <h3>Children</h3>
 <p>Gemla is intended for users 13 and older and does not knowingly collect data from children under 13. If you believe a child has given us data, contact us so we can delete it.</p>
@@ -138,53 +161,66 @@ th,td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertica
 
 <h3>Contact</h3>
 <p>Guilherme Xavier — <a href="mailto:guilhermexavierdev@gmail.com">guilhermexavierdev@gmail.com</a></p>
+</div>
+
 <h2 id="es" lang="es">Español (Latinoamérica)</h2>
-<p>Gemla es un juego de rompecabezas de bloques para celulares, desarrollado por Guilherme Xavier (desarrollador individual, responsable de los datos que trata la app). Esta política explica qué datos usa el juego, para qué y cómo puedes controlarlos.</p>
+<div lang="es">
+<p>Gemla es un juego de rompecabezas de bloques para Android y iPhone/iPad, desarrollado por Guilherme Xavier (desarrollador individual, responsable de los datos que trata la app). Esta política explica qué datos usa el juego, para qué y cómo puedes controlarlos.</p>
 
 <h3>Resumen</h3>
 <ul>
 <li>Puedes jugar <strong>sin registrarte</strong>. El juego crea automáticamente una cuenta anónima para guardar tu progreso.</li>
-<li>Si quieres, puedes <strong>entrar con Google</strong> para no perder tu progreso al cambiar de celular.</li>
+<li>Si quieres, puedes <strong>entrar con Google o con Apple</strong> para no perder tu progreso al cambiar de dispositivo.</li>
+<li>Los logros y la tabla del modo infinito usan <strong>Google Play Games</strong> (Android) o <strong>Game Center</strong> (iPhone/iPad).</li>
 <li>El juego muestra <strong>anuncios de Google AdMob</strong> y usa servicios de <strong>Google Firebase</strong>.</li>
-<li>En la <strong>clasificación del desafío diario</strong>, tu apodo y tu puntuación son visibles para otros jugadores.</li>
+<li>En las <strong>clasificaciones</strong> (desafío diario y semanal), tu apodo y tu puntuación son visibles para otros jugadores, que pueden denunciar apodos inapropiados.</li>
+<li>Las compras se hacen a través de <strong>Google Play</strong> o de la <strong>App Store</strong>; el juego nunca ve tus datos de pago.</li>
 <li>Puedes <strong>eliminar tu cuenta y tus datos</strong> en cualquier momento, desde el propio juego.</li>
 </ul>
 
 <h3>Datos que usa el juego</h3>
 <table>
 <tr><th>Dato</th><th>Para qué</th><th>Dónde se guarda</th></tr>
-<tr><td>Progreso del juego: estrellas por nivel, récords, monedas, estilos de bloque, resultados del desafío diario, ajustes de sonido, apodo</td><td>Guardar tu partida y sincronizarla entre dispositivos</td><td>En tu dispositivo y en Firebase Cloud Firestore (Google)</td></tr>
+<tr><td>Progreso del juego: estrellas por nivel, récords, monedas, poderes, estilos, misiones, regalos, racha del desafío diario, ajustes y apodo</td><td>Guardar tu partida y sincronizarla entre dispositivos</td><td>En tu dispositivo y en Firebase Cloud Firestore (Google)</td></tr>
 <tr><td>Identificador de la cuenta (anónimo, generado por Firebase Authentication)</td><td>Asociar el progreso contigo sin pedirte un registro</td><td>Firebase Authentication</td></tr>
-<tr><td>Nombre, correo electrónico e identificador de la cuenta de Google (solo si eliges "Entrar con Google")</td><td>Recuperar tu progreso en otro dispositivo</td><td>Firebase Authentication</td></tr>
-<tr><td>Apodo y puntuación en el desafío diario</td><td>Mostrar la clasificación del día, visible para los demás jugadores</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Nombre, correo electrónico e identificador de la cuenta de Google (solo si tocas "Entrar con Google")</td><td>Recuperar tu progreso en otro dispositivo</td><td>Firebase Authentication</td></tr>
+<tr><td>Nombre (si lo permites), correo electrónico (puede ser el correo oculto creado por Apple) e identificador de la cuenta de Apple (solo si tocas "Entrar con Apple")</td><td>Recuperar tu progreso en otro dispositivo</td><td>Firebase Authentication</td></tr>
+<tr><td>Apodo y puntuación en el desafío diario y en la clasificación semanal del modo infinito</td><td>Mostrar las clasificaciones, visibles para los demás jugadores</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Denuncia de apodo: identificador de quien denunció, identificador y apodo del jugador denunciado, clasificación y fecha</td><td>Moderar apodos inapropiados</td><td>Firebase Cloud Firestore</td></tr>
+<tr><td>Identificador de jugador, récord del modo infinito y logros</td><td>Logros y tabla de Play Games / Game Center</td><td>Google Play Games o Apple Game Center, en tu cuenta de juegos</td></tr>
+<tr><td>Artículos comprados (confirmación enviada por la tienda)</td><td>Desbloquear y restaurar lo que compraste</td><td>En tu dispositivo y en tu progreso guardado</td></tr>
 <tr><td>Eventos de uso del juego (p. ej., nivel iniciado/completado, puntuación, poderes usados), identificador de instalación, modelo del dispositivo, versión del sistema, país/región aproximados</td><td>Entender cómo se juega y ajustar la dificultad de los niveles</td><td>Google Analytics para Firebase</td></tr>
 <tr><td>Informes de fallos (registro técnico del error, estado del dispositivo, identificador de instalación)</td><td>Encontrar y corregir errores</td><td>Firebase Crashlytics</td></tr>
-<tr><td>Identificador de publicidad, dirección IP (que permite estimar la ubicación aproximada), información del dispositivo e interacciones con anuncios</td><td>Mostrar anuncios y medir su rendimiento</td><td>Google AdMob</td></tr>
+<tr><td>Identificador de instalación y señal de integridad de la app (Play Integrity en Android, App Attest/DeviceCheck en iPhone)</td><td>Descargar ajustes del juego y confirmar que las solicitudes vienen de la app original, para proteger las clasificaciones</td><td>Firebase Remote Config y Firebase App Check</td></tr>
+<tr><td>Identificador de publicidad (en iPhone, solo si permites el rastreo), dirección IP (que permite estimar la ubicación aproximada), información del dispositivo e interacciones con anuncios</td><td>Mostrar anuncios y medir su rendimiento</td><td>Google AdMob</td></tr>
 </table>
-<p>Gemla <strong>no</strong> accede a tus contactos, fotos, archivos, micrófono, cámara ni a tu ubicación precisa.</p>
+<p>Gemla <strong>no</strong> accede a tus contactos, fotos, archivos, micrófono, cámara ni a tu ubicación precisa. Los recordatorios del juego se programan en el propio dispositivo y no envían datos.</p>
 
 <h3>Anuncios y consentimiento</h3>
-<p>El juego muestra anuncios de Google AdMob: banners, anuncios entre partidas y anuncios con recompensa opcionales (por ejemplo, para continuar una partida). Para usuarios del Espacio Económico Europeo, el Reino Unido, Suiza y estados de EE. UU. con leyes de privacidad específicas, el juego muestra un formulario de consentimiento antes de mostrar anuncios, y puedes cambiar tu elección después con el botón de privacidad (ícono de escudo) en la pantalla de inicio. Descubre cómo usa Google la información de las apps que utilizan sus servicios: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<p>El juego muestra anuncios de Google AdMob: banners, anuncios entre partidas y anuncios con recompensa opcionales (por ejemplo, para ganar jugadas extra).</p>
+<p>Para usuarios del Espacio Económico Europeo, el Reino Unido, Suiza y estados de EE. UU. con leyes de privacidad específicas, el juego muestra un formulario de consentimiento antes de mostrar anuncios. Puedes cambiar tu elección después en <strong>Ajustes → Privacidad de anuncios</strong>.</p>
+<p>En iPhone y iPad, el juego pide permiso de rastreo (App Tracking Transparency). Si no lo permites, el identificador de publicidad no se usa y los anuncios siguen apareciendo, sin personalización basada en rastreo.</p>
+<p>Descubre cómo usa Google la información de las apps que utilizan sus servicios: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 
 <h3>Compras</h3>
-<p>"Quitar anuncios" es una compra única procesada por Google Play (o por la App Store, en iPhone). Gemla nunca ve ni guarda datos de tarjeta o de pago; la tienda solo le informa al juego si la compra se completó.</p>
+<p>El juego ofrece compras opcionales: "Quitar anuncios", el Paquete de Bienvenida y paquetes de monedas. Las procesa Google Play o la App Store. Gemla nunca ve ni guarda datos de tarjeta o de pago; la tienda solo le informa al juego qué artículo se compró.</p>
 
 <h3>Compartir</h3>
 <p>Cuando tocas "Compartir" en el resultado del desafío diario, el texto del resultado se envía a la app que elijas. Esa app pasa a tener el contenido y sigue su propia política.</p>
-<p>No vendemos tus datos. Los datos son tratados por los servicios de Google mencionados arriba, que actúan como encargados del tratamiento y pueden guardarlos en servidores fuera de tu país, según las políticas de Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> y <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<p>No vendemos tus datos. Los datos son tratados por los servicios de Google y de Apple mencionados arriba, que actúan como encargados del tratamiento y pueden guardarlos en servidores fuera de tu país, según sus políticas: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> y <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</p>
 
 <h3>Por cuánto tiempo</h3>
-<p>El progreso y la clasificación se guardan mientras exista tu cuenta. Los datos de Analytics se conservan hasta 14 meses. Los informes de fallos se conservan hasta 90 días. Al eliminar tu cuenta, los datos de progreso y de clasificación se borran de inmediato.</p>
+<p>El progreso y las puntuaciones en las clasificaciones se guardan mientras exista tu cuenta y se borran de inmediato cuando la eliminas. Las denuncias de apodos se guardan solo el tiempo necesario para la moderación. Los datos de Analytics se conservan hasta 14 meses y los informes de fallos hasta 90 días. Los logros y récords de Play Games y Game Center quedan en tu cuenta de Google o de Apple y siguen las reglas de esos servicios.</p>
 
 <h3 id="eliminar">Cómo eliminar tu cuenta y tus datos</h3>
 <ul>
-<li><strong>En el juego:</strong> toca el botón de cuenta (ícono de persona, en la esquina superior derecha de la pantalla de inicio) → <strong>Eliminar mi cuenta y mis datos</strong>. Esto borra tu progreso guardado en la nube, tus puntuaciones en la clasificación y tu cuenta; el juego empieza de cero.</li>
-<li><strong>Sin acceso al juego:</strong> envía un correo a <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20eliminar%20mis%20datos">guilhermexavierdev@gmail.com</a> con el asunto "Gemla - eliminar mis datos", indicando el correo de la cuenta de Google usada en el juego (si entraste con Google). Respondemos en un plazo de 30 días.</li>
+<li><strong>En el juego:</strong> toca <strong>Ajustes</strong> (engranaje, en la esquina superior derecha de la pantalla de inicio) → <strong>Cuenta</strong> → <strong>Eliminar mi cuenta y mis datos</strong>. Esto borra tu progreso guardado en la nube, tus puntuaciones en las clasificaciones y tu cuenta (si entraste con Apple, también se revoca el acceso de Gemla a tu cuenta de Apple); el juego empieza de cero.</li>
+<li><strong>Sin acceso al juego:</strong> envía un correo a <a href="mailto:guilhermexavierdev@gmail.com?subject=Gemla%20-%20eliminar%20mis%20datos">guilhermexavierdev@gmail.com</a> con el asunto "Gemla - eliminar mis datos", indicando el correo de la cuenta de Google o de Apple usada en el juego (si entraste con una de ellas). Respondemos en un plazo de 30 días.</li>
 </ul>
 <p>Más detalles: <a href="https://guixavr.github.io/gemla/delete-account/">https://guixavr.github.io/gemla/delete-account/</a>.</p>
 
 <h3>Tus derechos</h3>
-<p>Puedes, en cualquier momento, confirmar si tratamos tus datos, acceder a ellos, corregirlos (por ejemplo, cambiar tu apodo en la clasificación), pedir su eliminación y retirar tu consentimiento. Los datos que usan AdMob y Analytics los trata Google: puedes gestionarlos en <a href="https://myadcenter.google.com">https://myadcenter.google.com</a> y restablecer o eliminar el ID de publicidad en Configuración de Android &gt; Privacidad &gt; Anuncios (la ruta puede variar según el dispositivo). Para dudas o solicitudes, usa el contacto de abajo.</p>
+<p>Puedes, en cualquier momento, confirmar si tratamos tus datos, acceder a ellos, corregirlos (por ejemplo, cambiar tu apodo en la clasificación), pedir su eliminación y retirar tu consentimiento. Los datos que usan AdMob y Analytics los trata Google: puedes gestionarlos en <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>. Para restablecer el identificador de publicidad: en Android, en Configuración &gt; Privacidad &gt; Anuncios; en iPhone, en Configuración &gt; Privacidad y seguridad &gt; Rastreo (las rutas pueden variar según el dispositivo). Para dudas o solicitudes, usa el contacto de abajo.</p>
 
 <h3>Niños</h3>
 <p>Gemla está dirigido a mayores de 13 años y no recopila intencionalmente datos de niños menores de 13. Si crees que un niño nos proporcionó datos, contáctanos para que podamos borrarlos.</p>
@@ -194,5 +230,6 @@ th,td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertica
 
 <h3>Contacto</h3>
 <p>Guilherme Xavier — <a href="mailto:guilhermexavierdev@gmail.com">guilhermexavierdev@gmail.com</a></p>
+</div>
 </body>
 </html>
